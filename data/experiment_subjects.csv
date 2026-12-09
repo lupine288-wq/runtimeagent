@@ -1,0 +1,17 @@
+module_id,slug,module,intake,versions,versions_pass_on_disk,v0_sha,image,tests_at_v0,v0_order_seconds
+20,netty/netty,transport-native-epoll,original campaign,201,0,97276486599de0d72d16ceeac8802afa2c2249ef,otog/maven-3.9-eclipse-temurin-8-native,252,
+29,netty/netty,transport,original campaign,201,0,2d8d8916e5f0fec711b865b2e474eda2269656e2,otog/maven-3.9-eclipse-temurin-8-native,352,
+33,netty/netty,handler,original campaign,201,0,adccf97256009196c8dbff84e1685012b47ed961,otog/maven-3.9-eclipse-temurin-8-native,1094,
+1117,flowable/flowable-engine,modules/flowable-engine,2026-08 intake,201,201,e57861699df0991a15a3f4895696c7f69c738681,maven:3.9-eclipse-temurin-17,3581,840.9
+1122,flowable/flowable-engine,modules/flowable-cmmn-engine,2026-08 intake,201,201,5f65ec9627a67bbd3b20804fd50d353d3c9b76ec,maven:3.9-eclipse-temurin-17,1327,128.9
+1216,mapstruct/mapstruct,processor,2026-08 intake,201,201,a89c34f00c58e4b74bb81a102f7e615405c38692,maven:3.9-eclipse-temurin-17,1449,363.3
+1305,AsyncHttpClient/async-http-client,client,original campaign,201,0,d4f1e5835b81a5e813033ba2a64a07b020c70007,maven:3.9-eclipse-temurin-8,474,
+1497,apache/incubator-kie-drools,drools-test-coverage/test-compiler-integration,2026-08 intake,201,201,cfcd927b1bd02c6b111d45bd6fedb8e25762bd55,maven:3.9-eclipse-temurin-17,3382,281.0
+1683,javaparser/javaparser,javaparser-symbol-solver-testing,original campaign,201,0,6254c7538f14efe09176fc17e7e3dd7de3dfbb15,maven:3.9-eclipse-temurin-8,1524,
+1685,javaparser/javaparser,javaparser-core-testing,original campaign,201,0,2c8ce56933b17e6fa6fd9638aeaff604b24dd6c7,maven:3.9-eclipse-temurin-8,2209,
+1694,apache/iotdb,iotdb-core/confignode,2026-08 intake,201,201,0ad33adbae3168200442b37fb25160c26c2d26f9,maven:3.9-eclipse-temurin-17,255,328.1
+1778,spring-projects/spring-ai,models/spring-ai-openai,original campaign,201,0,39be9aeba29be4bfab8f8a35857381d845b8c807,maven:3.9-eclipse-temurin-17,224,
+2088,liquibase/liquibase,liquibase-standard,2026-08 intake,201,201,2f474fb30aefb132670d7804cdf005a546e3243c,maven:3.9-eclipse-temurin-17,690,75.8
+3320,apache/curator,curator-recipes,original campaign,201,0,dc6e78513aa076545552b2661940f6ed4bcc5e75,maven:3.9-eclipse-temurin-8,274,
+3323,apache/curator,curator-framework,original campaign,201,0,a162f5b4606277e87f93b93e47c32237490846e1,maven:3.9-eclipse-temurin-8,199,
+3613,apache/paimon,paimon-core,original campaign,201,0,1baa49444461e21d18c12de610e1c7957f9c07ab,maven:3.9-eclipse-temurin-8,1228,

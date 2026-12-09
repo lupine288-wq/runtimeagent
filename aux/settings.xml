@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  A Maven Central MIRROR, and nothing else.
+
+  NOT WIRED IN BY DEFAULT. To use it, append to MVN_OPTS in config_default.sh:
+
+      -s /otog/aux/settings.xml
+
+  ($tool_dir is already bind mounted at /otog read only, so no change to
+  runner.sh is needed. The local repository is deliberately NOT set here:
+  container/entrypoint.sh passes -Dmaven.repo.local explicitly and that has to
+  keep winning.)
+
+  WHY IT EXISTS. Compute nodes intermittently get "429 Too Many Requests" from
+  repo.maven.apache.org for every artifact in a build (zero successful
+  downloads, dead on the first request) while the same fetch from the login
+  node returns 200. Old versions of a module need artifacts that are not in
+  the 1.3 GB seeded repository, so they cannot ride it out on cache; the build
+  fails, with a status indistinguishable from a broken commit.
+
+  WHAT TO WEIGH BEFORE TURNING IT ON. The GCS bucket is a byte for byte mirror
+  of Central, so which artifacts resolve does not change. But maven does NOT
+  fall back from a mirror to the repository it mirrors: if the mirror is
+  missing something, or is down, the build fails rather than quietly going to
+  Central. That is why this is opt in rather than the default.
+-->
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0">
+  <mirrors>
+    <mirror>
+      <id>gcs-maven-central</id>
+      <name>Google Cloud Storage mirror of Maven Central</name>
+      <url>https://maven-central.storage-download.googleapis.com/maven2/</url>
+      <mirrorOf>central</mirrorOf>
+    </mirror>
+  </mirrors>
+</settings>
